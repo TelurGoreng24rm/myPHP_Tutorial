@@ -35,7 +35,7 @@ define('VARIABLES NAME' , 'VALUES');
 
 //echo 'hello,guys';
 
-define('NAME','John');
+define('NAME', 'John');
 
 $name = "ali";
 $age = 30;
@@ -75,13 +75,13 @@ echo $stringOne . $stringTwo;
 
     <h1><?php echo 'hello, guys'; ?></h1>
 
-    <div><?php echo $name;?> </div>
-     <div><?php echo $age;?> </div>
-         <div><?php echo NAME;?> </div>
+    <div><?php echo $name; ?> </div>
+    <div><?php echo $age; ?> </div>
+    <div><?php echo NAME; ?> </div>
 
 
-            <div>echo "My name is ABU and im $age";</div>
-            <div>echo 'My name is ABU and im $age';</div>
+    <div>echo "My name is ABU and im $age";</div>
+    <div>echo 'My name is ABU and im $age';</div>
 </body>
 
 </html>

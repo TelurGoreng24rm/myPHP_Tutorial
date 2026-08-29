@@ -63,15 +63,3 @@ while( $i < count($products) ) {
 */
 ?>
 
-<!DOCTYPE html>
-<html>
-
-<head>
-    <title>My PHP Tutorial</title>
-</head>
-
-<body>
-
-</body>
-
-</html>
